@@ -1,0 +1,222 @@
+[
+  {
+    "text": "By creating an account, you confirm that you are at least eighteen years of age and agree to provide accurate contact information so that we can send you essential security alerts and service notices.",
+    "label": "Safe Standard Clause"
+  },
+  {
+    "text": "You are responsible for maintaining the confidentiality of your login password and enabling two-factor authentication where available, and you should notify our support team promptly if you suspect unauthorized access.",
+    "label": "Safe Standard Clause"
+  },
+  {
+    "text": "You retain full ownership and intellectual property rights to all documents, notes, and files you upload to the platform, and we access them solely to provide synchronization and backup services.",
+    "label": "Safe Standard Clause"
+  },
+  {
+    "text": "You may export a complete copy of your account data in standard JSON or CSV format at any time from your account settings dashboard without incurring any export fees or waiting periods.",
+    "label": "Safe Standard Clause"
+  },
+  {
+    "text": "We may temporarily suspend access to the service for scheduled system maintenance and will post advance notice on our status page at least forty-eight hours prior to any planned downtime.",
+    "label": "Safe Standard Clause"
+  },
+  {
+    "text": "You may cancel your monthly subscription at any time with a single click from your billing settings page, and you will continue to have full access through the end of your current paid period.",
+    "label": "Safe Standard Clause"
+  },
+  {
+    "text": "We use strictly necessary session cookies to keep you signed in and protect against cross-site request forgery, and optional analytics cookies remain disabled unless you explicitly opt in.",
+    "label": "Safe Standard Clause"
+  },
+  {
+    "text": "In the event of a confirmed security breach affecting your personal information, we will notify you by email within seventy-two hours with a clear summary of the incident and protective steps.",
+    "label": "Safe Standard Clause"
+  },
+  {
+    "text": "All software components distributed under open-source licenses remain governed by their respective open-source license terms, which are listed in full in the about section of the application.",
+    "label": "Safe Standard Clause"
+  },
+  {
+    "text": "If you believe your copyrighted work has been infringed on our platform, please submit a written notice to our designated copyright agent with the URL and proof of ownership for prompt review.",
+    "label": "Safe Standard Clause"
+  },
+  {
+    "text": "Nothing in this agreement limits or waives your statutory consumer rights under applicable local law, and you remain free to bring eligible claims in small claims court.",
+    "label": "Safe Standard Clause"
+  },
+  {
+    "text": "Your seven-day free trial will automatically convert into a full-price annual subscription billed at two hundred forty dollars unless you cancel at least seventy-two hours before the trial expires.",
+    "label": "Hidden Auto-Renewal or Cancellation Trap"
+  },
+  {
+    "text": "To cancel your recurring membership, you must send a notarized physical letter via certified postal mail to our corporate office; cancellation requests submitted online or by email will be ignored.",
+    "label": "Hidden Auto-Renewal or Cancellation Trap"
+  },
+  {
+    "text": "Your subscription automatically renews for successive twelve-month terms at our then-current standard rate, which we may increase without obtaining your affirmative consent prior to charging your card.",
+    "label": "Hidden Auto-Renewal or Cancellation Trap"
+  },
+  {
+    "text": "Cancellation requests are accepted only by telephone between 9:00 AM and 11:00 AM Eastern Time on Tuesdays and Thursdays, and any request left on voicemail will not stop automatic billing.",
+    "label": "Hidden Auto-Renewal or Cancellation Trap"
+  },
+  {
+    "text": "If you fail to provide written notice of non-renewal at least sixty days before your anniversary date, your contract will automatically lock in for another full year at the non-discounted rate.",
+    "label": "Hidden Auto-Renewal or Cancellation Trap"
+  },
+  {
+    "text": "Even if you delete the mobile application from your device or deactivate your profile, your paid subscription continues to automatically renew and bill your payment method each month.",
+    "label": "Hidden Auto-Renewal or Cancellation Trap"
+  },
+  {
+    "text": "We reserve the right to enroll all basic plan users into our premium recurring protection tier after thirty days and automatically charge the monthly renewal fee unless you locate and uncheck the opt-out box.",
+    "label": "Hidden Auto-Renewal or Cancellation Trap"
+  },
+  {
+    "text": "Your annual plan renews automatically without a reminder email, and once the renewal charge posts to your statement, no partial or prorated refunds will be issued for unused months.",
+    "label": "Hidden Auto-Renewal or Cancellation Trap"
+  },
+  {
+    "text": "To complete account cancellation, you must first complete an in-person retention interview with a billing specialist and pay a twenty-five dollar account closure processing fee.",
+    "label": "Hidden Auto-Renewal or Cancellation Trap"
+  },
+  {
+    "text": "Promotional introductory pricing applies only to the first billing cycle, after which your plan automatically renews at triple the introductory rate unless you cancel thirty days in advance.",
+    "label": "Hidden Auto-Renewal or Cancellation Trap"
+  },
+  {
+    "text": "If your primary credit card expires before renewal, you authorize us to automatically query card updater networks and charge any backup payment method to keep your recurring subscription active.",
+    "label": "Hidden Auto-Renewal or Cancellation Trap"
+  },
+  {
+    "text": "By using our mobile app, you grant us the right to collect, aggregate, sell, and license your precise GPS location, browsing history, and device identifiers to third-party data brokers and advertisers.",
+    "label": "Third-Party Data Selling or Tracking"
+  },
+  {
+    "text": "We share your email address, purchase history, and behavioral profile with our commercial marketing partners and ad networks so they can track you across unrelated websites and apps.",
+    "label": "Third-Party Data Selling or Tracking"
+  },
+  {
+    "text": "Our platform embeds third-party tracking pixels and software development kits that continuously monitor your keystrokes, screen interactions, and installed applications for targeted advertising resale.",
+    "label": "Third-Party Data Selling or Tracking"
+  },
+  {
+    "text": "You consent to the commercial sale and transfer of your personal demographic attributes, search queries, and inferred health interests to insurance analytics firms and external data aggregators.",
+    "label": "Third-Party Data Selling or Tracking"
+  },
+  {
+    "text": "Even when you enable Do Not Track in your browser, we continue to collect cross-site behavioral telemetry and sell audience segments to third-party programmatic advertising exchanges.",
+    "label": "Third-Party Data Selling or Tracking"
+  },
+  {
+    "text": "We may upload hashed versions of your contact list and phone number to social media advertising platforms and data enrichment vendors to build lookalike profiles without additional notice.",
+    "label": "Third-Party Data Selling or Tracking"
+  },
+  {
+    "text": "All voice recordings, smart-home sensor logs, and viewing habits captured by our service may be shared with external affiliate networks for commercial monetization and targeted ad delivery.",
+    "label": "Third-Party Data Selling or Tracking"
+  },
+  {
+    "text": "Third-party advertisers may place persistent supercookies and device-fingerprinting scripts on your browser to track your online activity long after you clear your standard browser cookies.",
+    "label": "Third-Party Data Selling or Tracking"
+  },
+  {
+    "text": "We reserve the right to sell or license your anonymized and pseudonymized behavioral profiles to any third-party buyer for commercial research, credit scoring, or targeted marketing campaigns.",
+    "label": "Third-Party Data Selling or Tracking"
+  },
+  {
+    "text": "By accepting these terms, you waive any right to opt out of third-party data sharing with our affiliate marketing partners, who may contact you with commercial offers indefinitely.",
+    "label": "Third-Party Data Selling or Tracking"
+  },
+  {
+    "text": "Our background location service collects continuous Wi-Fi, Bluetooth beacon, and GPS coordinates even when the app is closed and sells foot-traffic analytics to retail marketing firms.",
+    "label": "Third-Party Data Selling or Tracking"
+  },
+  {
+    "text": "Under no circumstances shall the company be liable for any direct, indirect, incidental, consequential, or punitive damages, and our total aggregate liability to you shall never exceed one dollar.",
+    "label": "Unfair Penalty or Liability Waiver"
+  },
+  {
+    "text": "If you terminate your annual agreement early or dispute a charge with your bank, you agree to pay an immediate liquidated damages penalty of two hundred fifty dollars plus collection costs.",
+    "label": "Unfair Penalty or Liability Waiver"
+  },
+  {
+    "text": "You agree to fully indemnify, defend, and hold harmless the company from any claims, losses, or legal fees arising out of our own software defects, billing mistakes, or data breaches.",
+    "label": "Unfair Penalty or Liability Waiver"
+  },
+  {
+    "text": "The service is provided strictly as-is without any warranty of any kind, and we disclaim all liability even for gross negligence, unauthorized account charges, or permanent loss of your paid files.",
+    "label": "Unfair Penalty or Liability Waiver"
+  },
+  {
+    "text": "Any late payment or declined renewal charge incurs an immediate fifty-dollar administrative penalty fee per day until the balance is settled in full, regardless of the original subscription price.",
+    "label": "Unfair Penalty or Liability Waiver"
+  },
+  {
+    "text": "If you initiate a credit card chargeback for any reason, we may permanently lock your account, forfeit your prepaid credits, and assess a one hundred fifty dollar chargeback penalty fee.",
+    "label": "Unfair Penalty or Liability Waiver"
+  },
+  {
+    "text": "We are not responsible for any financial losses, identity theft, or unauthorized transactions resulting from security vulnerabilities on our servers, and you assume all risk of using the service.",
+    "label": "Unfair Penalty or Liability Waiver"
+  },
+  {
+    "text": "Should you exceed your monthly API quota by even one request, your account will be assessed an automatic overage penalty of five hundred dollars without prior warning or usage cap.",
+    "label": "Unfair Penalty or Liability Waiver"
+  },
+  {
+    "text": "You waive all implied warranties of merchantability and fitness for a particular purpose, and agree that the company owes zero compensation if the paid service becomes permanently unavailable.",
+    "label": "Unfair Penalty or Liability Waiver"
+  },
+  {
+    "text": "Posting a negative public review or disparaging comment about our billing practices constitutes a material breach subject to a contractual penalty of one thousand dollars in liquidated damages.",
+    "label": "Unfair Penalty or Liability Waiver"
+  },
+  {
+    "text": "Our maximum liability for personal injury, property damage, or data loss caused by our products is capped at the amount you paid in the last thirty days, even if that amount is zero.",
+    "label": "Unfair Penalty or Liability Waiver"
+  },
+  {
+    "text": "Any dispute, claim, or controversy arising out of these terms shall be resolved exclusively through final and binding individual arbitration rather than in any court of law.",
+    "label": "Forced Arbitration"
+  },
+  {
+    "text": "You expressly waive your constitutional right to a trial by jury and agree not to bring or participate in any class action, consolidated proceeding, or representative lawsuit against us.",
+    "label": "Forced Arbitration"
+  },
+  {
+    "text": "All legal claims against the company must be submitted to private binding arbitration before an arbitrator chosen solely by the company, and the arbitrator's decision cannot be appealed.",
+    "label": "Forced Arbitration"
+  },
+  {
+    "text": "You agree that you may bring claims against us only in your individual capacity in mandatory arbitration, and an arbitrator may never consolidate more than one person's claims.",
+    "label": "Forced Arbitration"
+  },
+  {
+    "text": "By continuing to use this website, you agree to mandatory private arbitration in Wilmington, Delaware, and waive any right to pursue judicial remedies in state or federal court.",
+    "label": "Forced Arbitration"
+  },
+  {
+    "text": "All arbitration proceedings shall remain strictly confidential, you must pay your own filing and attorneys' fees, and you waive the right to seek class-wide injunctive relief.",
+    "label": "Forced Arbitration"
+  },
+  {
+    "text": "Any claim not filed in binding individual arbitration within one year after it arises is permanently barred, and you waive any right to opt out of this mandatory arbitration agreement.",
+    "label": "Forced Arbitration"
+  },
+  {
+    "text": "Disputes over billing, privacy, or service termination may not be heard by a judge or jury and must instead be adjudicated exclusively through binding private arbitration.",
+    "label": "Forced Arbitration"
+  },
+  {
+    "text": "You waive any right to join a mass arbitration, collective action, or private attorney general action, and agree to resolve every claim solely through individual binding arbitration.",
+    "label": "Forced Arbitration"
+  },
+  {
+    "text": "Even if a court finds part of these terms unenforceable, the mandatory binding arbitration clause and class action waiver shall remain in full force for all past and future disputes.",
+    "label": "Forced Arbitration"
+  },
+  {
+    "text": "Notice of any dispute must be sent sixty days before initiating mandatory binding arbitration, and you irrevocably surrender your right to litigate claims in public court.",
+    "label": "Forced Arbitration"
+  }
+]
