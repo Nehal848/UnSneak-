@@ -1,0 +1,17 @@
+TERMS OF SERVICE
+
+1. Acceptance of Terms
+
+By accessing or using the NovaCloud platform, mobile applications, or any related services provided by NovaCloud Technologies Inc. ("Company", "we", or "us"), you agree to be bound by these Terms of Service and all applicable laws and regulations. If you do not agree with any part of these terms, you must immediately discontinue your use of the service and delete your account.
+
+2. Automatic Renewal and Billing
+
+Your subscription will automatically renew at the end of each billing cycle unless you cancel at least seventy-two hours prior to the renewal date through your account settings page or by contacting customer support in writing. You authorize us to charge your designated payment method for the then-current subscription fee, which may be increased upon thirty days' advance notice posted on our website without requiring your affirmative consent.
+
+3. Binding Arbitration and Class Action Waiver
+
+Any dispute, claim, or controversy arising out of or relating to these Terms or the breach, termination, enforcement, interpretation, or validity thereof, including the determination of the scope or applicability of this agreement to arbitrate, shall be determined by binding individual arbitration rather than in court. You and the Company agree that each may bring claims against the other only in your or its individual capacity, and not as a plaintiff or class member in any purported class, consolidated, or representative proceeding. Furthermore, unless both you and the Company agree otherwise, the arbitrator may not consolidate more than one person's claims and may not otherwise preside over any form of a representative or class proceeding, and you expressly waive any right to a trial by jury. By continuing to use the service after any modification to this section, you reaffirm your consent to waive judicial remedies, and you acknowledge that you have thirty days from account creation to opt out by sending a signed physical letter to our corporate headquarters in Wilmington, Delaware. Notice of any dispute must be sent by certified mail at least sixty days before initiating arbitration, and all arbitration proceedings shall be conducted confidentially under the rules of the designated arbitration administrator, with each party bearing its own attorneys' fees unless otherwise mandated by statute. All claims must be filed within one year after such claim arose or be forever barred, regardless of any statute or law to the contrary, and you agree that equitable relief may only be sought in the state or federal courts located in Delaware.
+
+4. Limitation of Liability
+
+To the maximum extent permitted by applicable law, in no event shall NovaCloud Technologies Inc., its affiliates, directors, employees, or licensors be liable for any indirect, incidental, special, consequential, or punitive damages, including without limitation loss of profits, data, use, goodwill, or other intangible losses, resulting from your access to or use of or inability to access or use the service.
