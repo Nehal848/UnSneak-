@@ -1,0 +1,23 @@
+CLEARVIEW PRIVACY POLICY
+
+Effective Date: January 1, 2026
+
+1. Data Minimization and Collection
+
+ClearView Notes ("ClearView", "we", or "us") collects only the minimum personal information strictly necessary to provide and maintain your account, which consists of your email address and your encrypted note synchronization metadata. We do not collect your precise geolocation, contacts, browsing history outside our application, or biometric identifiers, and all note contents are encrypted on your device prior to synchronization.
+
+2. No Selling or Third-Party Advertising Tracking
+
+We never sell, rent, lease, or trade your personal information to data brokers, advertisers, or third-party marketing networks under any circumstances. Our application contains zero third-party advertising trackers, behavioral profiling pixels, or cross-site tracking scripts, and your usage data is never used to train external advertising or profiling models.
+
+3. User Control, Export, and One-Click Deletion
+
+You retain full ownership of all content you create within ClearView and may export your entire account archive in standard open formats at any time without fee or restriction. You may permanently delete your account and all associated server-side data with a single click from your account settings, and all backups containing your data are purged within thirty days.
+
+4. Transparent Security and Breach Notification
+
+We protect your account data using industry-standard encryption in transit and at rest, and we restrict internal employee access to production systems using strict multi-factor authentication and audit logging. In the unlikely event of a security incident affecting your personal data, we will notify you via email within seventy-two hours with a plain-language summary of what occurred and recommended protective steps.
+
+5. Fair Dispute Resolution and Governing Law
+
+If you have any concern or dispute regarding our privacy practices, you may contact our dedicated privacy team directly, and we commit to working with you in good faith to resolve the issue promptly. Nothing in this Privacy Policy waives your right to bring an individual claim in small claims court or any court of competent jurisdiction, nor does it restrict your statutory rights under applicable consumer protection laws.
